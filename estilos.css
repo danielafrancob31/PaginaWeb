@@ -1,0 +1,90 @@
+*{
+    margin: 0%;
+    padding: 0%;
+
+}
+body{
+    background: rgb(231, 231, 231);
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+#container{
+        width: 1100px;
+        margin: auto;
+        border: 1px solid black;
+}
+header{
+    background-color: lightcoral;
+    height: 100px;
+    width: 100%;
+    margin: 0%;
+    text-align: center;  
+    line-height: 100px; /*la alrura de la caja de arriba*/
+    color: blanchedalmond; /*Color de letra de la caja*/
+    border-bottom: 3px solid lightblue; /*Borde de abajo, se puede cambiar dependiendo arriba o a un lado*/
+
+}
+nav{
+    background-color: lightblue;
+    height: 50px;
+    border-bottom: 1px solid black;
+
+
+
+}
+nav ul li{
+    float: left; /*hacer que elmenu se haga a la izquierda*/
+    list-style: none; /*para que no tenga ningun tipo de estilola letra*/
+    margin: 10px; /*margen para que los elementos se separen*/
+    line-height: 30px;
+
+
+}
+
+.clearfix{
+        clear: both; /* es paracuando flote un elemento todo lo demas se quede en su lugar*/
+        
+}
+#content{
+    float: left;
+    width: calc(80% - 80px);
+    min-height: 500px;
+    background-color: lightcyan;
+    padding: 40px;
+
+}
+aside{
+    float: left;
+    width: calc(20% - 20px);
+    min-height: 500px;
+    background-color: lightsalmon;
+    padding: 10px; /*margenes interiores se puede solo por un lado tambien, arriba abajo*/
+
+}
+.article{
+    color: black;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid lightslategray;
+
+}
+
+.article:first-child{
+    padding-top: 10px;
+    border-top: 1px solid lightslategray;
+
+}
+
+
+footer{
+    background-color: rgb(95, 117, 241);
+    color: black;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+    clear: both;
+    
+   
+
+}
